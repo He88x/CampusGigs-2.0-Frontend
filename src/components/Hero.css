@@ -1,0 +1,280 @@
+
+.hero {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  column-gap: 80px;
+  padding: 72px 6%;
+  overflow: hidden;
+  background-color: #e5ede7;
+}
+
+
+
+.hero-content {
+  width: 100%;
+  max-width: 680px;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+}
+
+
+.hero-label {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background-color: #e5ede7;
+  color: #174a3a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  max-width: 760px;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.hero h1 span {
+  color: #b88728;
+}
+
+.hero-description {
+  max-width: 620px;
+  margin-bottom: 32px;
+  color: #59625c;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 760px;
+  padding: 10px;
+  border: 1px solid #e4e3dc;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 12px 35px rgba(23, 74, 58, 0.06);
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 12px;
+  padding-left: 12px;
+}
+
+.search-icon {
+  color: #69736c;
+  font-size: 1.6rem;
+}
+
+.search-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  color: #303934;
+  background: transparent;
+  font-size: 0.95rem;
+}
+
+.search-input-wrapper input::placeholder {
+  color: #8a908b;
+}
+
+.hero-search button {
+  padding: 15px 24px;
+  border: none;
+  border-radius: 9px;
+  background-color: #174a3a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.hero-search button:hover {
+  background-color: #10382b;
+}
+
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  color: #59625c;
+  font-size: 0.9rem;
+}
+
+.hero-trust span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #e5ede7;
+  color: #174a3a;
+  font-weight: 700;
+}
+
+
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding: 64px 6%;
+  }
+
+  .hero-content {
+    max-width: 760px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 560px;
+    justify-self: center;
+    margin: 0 auto;
+  }
+
+  .hero-floating-card {
+    left: -12px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    gap: 30px;
+    padding: 48px 5%;
+  }
+
+  .hero-visual {
+    min-height: 310px;
+  }
+
+  .hero-image {
+    height: 290px;
+  }
+
+  .hero-floating-card {
+    left: -5px;
+    bottom: 12px;
+    max-width: 255px;
+    padding: 12px;
+  }
+}
+
+
+/* Hero image and decorative elements */
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  min-height: 430px;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image-backdrop {
+  position: absolute;
+  inset: 20px 0 20px 25px;
+  border-radius: 48% 48% 24px 24px;
+  background-color: #e6ad45;
+  transform: rotate(4deg);
+}
+
+.hero-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 48% 48% 24px 24px;
+  box-shadow: 0 20px 50px rgba(23, 74, 58, 0.13);
+}
+
+.hero-floating-card {
+  position: absolute;
+  z-index: 2;
+  left: -45px;
+  bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: min(290px, calc(100% - 10px));
+  padding: 18px;
+  border: 1px solid #e8e6de;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-shadow: 0 15px 35px rgba(23, 74, 58, 0.12);
+}
+
+.hero-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: #e5ede7;
+  color: #174a3a;
+  font-size: 1.3rem;
+}
+
+.hero-card-label {
+  margin: 0 0 5px;
+  color: #8b641c;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.hero-card-detail {
+  margin-top: 5px;
+  color: #59625c;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.hero-floating-card h3 {
+  margin: 0;
+  color: #174a3a;
+  font-size: 1rem;
+}
+
+.hero-decoration {
+  position: absolute;
+  z-index: 0;
+  border: 2px solid #174a3a;
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.hero-decoration-one {
+  top: 0;
+  right: -15px;
+  width: 65px;
+  height: 65px;
+}
+
+.hero-decoration-two {
+  bottom: 0;
+  left: 10px;
+  width: 38px;
+  height: 38px;
+}

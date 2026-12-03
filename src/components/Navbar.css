@@ -1,0 +1,142 @@
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 6%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e7e2;
+  position: relative;
+}
+
+.navbar-logo {
+  color: #174a3a;
+  font-size: 1.6rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.navbar-logo span {
+  color: #303934;
+}
+
+/* Desktop menu structure */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  margin-left: 48px;
+  gap: 24px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+
+  /* Keep navigation links at the center of the navbar */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.navbar-links a,
+.login-link {
+  color: #303934;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.navbar-links a:hover,
+.login-link:hover {
+  color: #174a3a;
+}
+
+.signup-button {
+  padding: 12px 20px;
+  background-color: #174a3a;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.signup-button:hover {
+  background-color: #10382b;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Tablet and mobile */
+@media (max-width: 800px) {
+  .navbar {
+    position: relative;
+    flex-wrap: wrap;
+    padding: 18px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    padding: 8px 12px;
+    border: 1px solid #e8e7e2;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #174a3a;
+    font-size: 1.4rem;
+    cursor: pointer;
+  }
+
+  .navbar-menu {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    margin: 0;
+    padding: 20px 0 8px;
+  }
+
+  .navbar-menu.open {
+    display: flex;
+  }
+
+  .navbar-links {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .navbar-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    margin-left: 0;
+    padding-top: 18px;
+    border-top: 1px solid #e8e7e2;
+  }
+
+  .navbar-actions a {
+    text-align: center;
+  }
+}
